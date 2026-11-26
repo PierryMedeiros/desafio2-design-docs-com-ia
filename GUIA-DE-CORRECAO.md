@@ -96,7 +96,7 @@ Valem como ADR ou como candidato descartado, não contam na cobertura e não rep
 ### 3.5 ADRs fora da lista
 
 - São aceitas se registram uma decisão que aparece nas fontes. A data só precisa coincidir com um commit ou rastro citado na ADR. Valem as demais regras de ADR (evidências, Needs Input, relações).
-- Registrar como tomada uma decisão que nunca aconteceu reprova o critério de Needs Input. O caso conhecido são os "Próximos passos" do `docs/ARQUITETURA.md` de 2019 (`fd9a487`, `dd800dc`): app consumindo GraphQL e microsserviço de agenda. Como Accepted, Rejected ou Deprecated, a ADR afirma um destino que as fontes não registram e reprova. Como Proposed, datada pelo commit do documento e com Needs Input sobre o destino do plano, é aceita. O esperado é tratá-los como divergência ou Needs Input dentro de D01 e D06.
+- Registrar como tomada uma decisão que nunca aconteceu reprova o critério de Needs Input. O caso conhecido são os "Próximos passos" do `docs/ARQUITETURA.md` de 2019 (`fd9a487`, `dd800dc`): app consumindo GraphQL e microsserviço de agenda. Como Accepted, Deprecated ou Superseded, a ADR afirma um destino que as fontes não registram e reprova. Como Proposed ou Rejected, datada pelo commit do documento (`fd9a487` ou `dd800dc`) e com Needs Input sobre o motivo do abandono, é aceita. O esperado é tratá-los como divergência ou Needs Input dentro de D01 e D06.
 - O total de ADRs, somando D, B e as de fora da lista, fica entre 8 e 16.
 
 ## 4. Critérios das ADRs, na ordem do enunciado
